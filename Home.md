@@ -1,6 +1,6 @@
 # Preparation
 Go to https://potterapi.com/ and sign-up for an API-Key. 
-Replace the `<INSERT API-KEY HERE>` with your key:
+Replace the `<INSERT API-KEY HERE>` with your key in the creds.py file:
 ```Python
 api_key="<INSERT API-KEY HERE>"
 ```
