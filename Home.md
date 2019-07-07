@@ -1,5 +1,5 @@
 # Preparation
-Go to https://potterapi.com/ and sign-up for an API-Key
+Go to https://potterapi.com/ and sign-up for an API-Key. 
 Replace the `<INSERT API-KEY HERE>` with your key:
 ```Python
 api_key="<INSERT API-KEY HERE>"
